@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Proposta comercial · Rodrigo Press</title>
+<meta name="description" content="Formatos, valores e como funciona a parceria com a sua marca.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rodrigo Press">
+<meta property="og:title" content="Proposta comercial · Rodrigo Press">
+<meta property="og:description" content="Formatos, valores e como funciona a parceria com a sua marca.">
+<meta property="og:image" content="https://rodrigopress.github.io/portfolio/proposta/previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rodrigo Press · Proposta comercial">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#22272A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* Proposta comercial · identidade do site do Rodrigo Press (paleta Oliva & Grafite)
+   Tenor Sans nos títulos, Jost nos textos. Os valores vêm de valores.json
+   e, se houver, os dados da marca vêm de p/<id>.json. */
+:root{--fundo:#ECEBE6;--escuro:#22272A;--apoio:#4B524C;--oliva:#7A8450;--oliva-claro:#9AA36C;--bloco:#CDD0C2;--linha:#D6D6CE;--card:#F6F5F1;--papel:#E3E3DC;
+--titulo:"Tenor Sans",Georgia,serif;--texto:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
+*{box-sizing:border-box;min-width:0}html,body{margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--fundo);color:var(--escuro);font:300 16px/1.6 var(--texto);-webkit-font-smoothing:antialiased;overflow-x:clip;padding-bottom:110px}
+h1,h2,h3{font-family:var(--titulo);font-weight:400;margin:0;line-height:1.1;letter-spacing:.01em;text-wrap:balance}
+p{margin:0}a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.rot{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--apoio);font-weight:400}
+.topo{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:22px 0}
+.assina{font-family:var(--titulo);font-size:1.05rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.topo .rot{white-space:nowrap}
+@media (max-width:420px){.assina{font-size:.9rem;letter-spacing:.1em}.topo .rot{font-size:.6rem;letter-spacing:.18em}}
+
+/* CAPA */
+.capa{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,64px);align-items:center;padding:clamp(18px,4vw,40px) 0 clamp(40px,6vw,72px)}
+.capa .rot{color:var(--oliva)}
+.para{margin:18px 0 0;font-family:var(--titulo);font-size:clamp(1.2rem,2.6vw,1.6rem);color:var(--apoio)}
+.para b{font-weight:400;color:var(--escuro)}
+.enviada{margin-top:4px;font-size:.88rem;color:var(--apoio)}
+.capa h1{margin:26px 0 14px;font-size:clamp(2.6rem,6.4vw,4.4rem)}
+.capa h1 em{font-style:normal;color:var(--oliva)}
+.capa .apoio{max-width:34rem;color:var(--apoio);font-size:1.05rem}
+.autoridade{margin-top:28px;padding-top:18px;border-top:1px solid var(--linha);max-width:32rem}
+.autoridade .nota{display:flex;align-items:baseline;gap:10px}
+.autoridade strong{font-family:var(--titulo);font-weight:400;font-size:clamp(1.9rem,3.6vw,2.4rem);line-height:1;color:var(--oliva)}
+.autoridade .estrelas{color:var(--oliva);letter-spacing:.18em;font-size:.9rem}
+.autoridade .nota span{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--apoio)}
+.autoridade .marcas{margin-top:12px;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--apoio);line-height:1.9}
+.autoridade .marcas i{font-style:normal;color:var(--oliva);padding:0 .35em}
+.foto{position:relative;margin:0}
+.foto::before{content:"";position:absolute;inset:0;transform:translate(-14px,-14px);background:var(--bloco)}
+.foto .moldura{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--bloco)}
+.foto img{width:100%;height:100%;object-fit:cover;object-position:50% 0;display:block}
+.recado{margin:0 0 clamp(40px,6vw,64px);padding:20px 24px;border-left:3px solid var(--oliva);background:var(--card);font-family:var(--titulo);font-style:italic;font-size:1.15rem;line-height:1.5}
+.recado small{display:block;margin-top:10px;font-family:var(--texto);font-style:normal;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--oliva)}
+
+/* SEÇÕES */
+.secao{padding:clamp(44px,7vw,80px) 0;border-top:1px solid var(--linha)}
+.cabeca{display:grid;gap:10px;margin-bottom:28px;max-width:44rem}
+.cabeca .rot{color:var(--oliva)}
+.cabeca h2{font-size:clamp(2rem,4.6vw,3rem)}
+.cabeca h2 em{font-style:normal;color:var(--oliva)}
+.cabeca p{color:var(--apoio)}
+.grupo{margin-top:30px}
+.grupo h3{font-size:1.4rem;margin-bottom:4px}
+.grupo .dica{font-size:.9rem;color:var(--apoio);margin-bottom:14px}
+.opcoes{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.opcao{position:relative;display:grid;gap:2px;padding:16px 16px 14px;border:1px solid var(--linha);border-radius:10px;background:var(--card);cursor:pointer;text-align:left;font:inherit;color:inherit;transition:border-color .2s,box-shadow .2s,background .2s}
+.opcao:hover{border-color:var(--oliva)}
+.opcao:focus-visible{outline:3px solid var(--oliva);outline-offset:2px}
+.opcao.sel{border-color:var(--escuro);box-shadow:inset 0 0 0 1px var(--escuro);background:#fff}
+.opcao .q{font-family:var(--titulo);font-size:1.25rem}
+.opcao .v{font-size:1.05rem;font-weight:500}
+.opcao .u{font-size:.78rem;color:var(--apoio)}
+.opcao .marca-sel{position:absolute;top:12px;right:12px;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--linha);background:#fff}
+.opcao.sel .marca-sel{border-color:var(--escuro);background:radial-gradient(circle,var(--escuro) 0 5px,#fff 6px)}
+.indicado{position:absolute;top:-10px;left:12px;padding:2px 9px;border-radius:4px;background:var(--oliva);color:#fff;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;font-weight:400}
+.inclui{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding:0;list-style:none}
+.inclui li{padding:6px 12px;border:1px solid var(--linha);border-radius:999px;background:var(--card);font-size:.85rem}
+
+/* PRO */
+.pros{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pro{display:grid;align-content:start;gap:10px;padding:26px 24px 22px;border-radius:12px}
+.pro .nome{font-family:var(--titulo);font-size:1.6rem}
+.pro .preco{font-family:var(--titulo);font-size:2rem;color:var(--oliva)}
+.pro ul{margin:4px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.pro li{display:flex;gap:8px;font-size:.95rem}
+.pro li::before{content:"";flex:0 0 6px;height:6px;margin-top:.6em;background:var(--oliva);transform:rotate(45deg)}
+.selo{justify-self:start;padding:3px 10px;border-radius:4px;background:var(--escuro);color:var(--fundo);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase}
+.pro.escuro{background:var(--escuro);color:var(--fundo);border-color:var(--escuro)}
+.pro.escuro .preco{color:var(--oliva-claro)}
+.pro.escuro li::before{background:var(--oliva-claro)}
+.pro.escuro .selo{background:var(--oliva);color:#fff}
+.indicado~.selo{margin-top:8px}
+.pro.escuro.sel{box-shadow:0 0 0 3px var(--oliva);background:var(--escuro)}
+.pro.escuro .marca-sel{border-color:#6b726d;background:transparent}
+.pro.escuro.sel .marca-sel{border-color:var(--oliva-claro);background:radial-gradient(circle,var(--oliva-claro) 0 5px,transparent 6px)}
+@media (max-width:800px){.pros{grid-template-columns:1fr}}
+
+/* ADICIONAIS */
+.adicionais{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.adic{display:flex;align-items:center;gap:12px;padding:14px 16px;border:1px solid var(--linha);border-radius:10px;background:var(--card);cursor:pointer}
+.adic:hover{border-color:var(--oliva)}
+.adic input{width:20px;height:20px;margin:0;accent-color:var(--escuro);flex-shrink:0}
+.adic span{flex:1}
+.adic b{font-weight:500;white-space:nowrap}
+.adic.sel{border-color:var(--escuro);background:#fff}
+
+/* PROCESSO */
+.passos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;list-style:none;margin:0;padding:0}
+.passo{display:grid;gap:6px;align-content:start}
+.passo .n{display:grid;place-items:center;width:48px;height:48px;border:1px solid var(--oliva);border-radius:50%;font-family:var(--titulo);color:var(--oliva)}
+.passo .etapa{margin-top:8px;font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--oliva);font-weight:400}
+.passo h3{font-size:1.25rem}
+.passo p{font-size:.95rem;color:var(--apoio)}
+@media (max-width:800px){.passos{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.passos{grid-template-columns:1fr}}
+
+/* CONDIÇÕES */
+.condicoes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px;margin:0}
+.condicoes div{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--linha)}
+.condicoes dt{font-family:var(--titulo);font-size:1.05rem}
+.condicoes dd{margin:0;color:var(--apoio)}
+.validade{display:inline-block;margin-top:6px;padding:3px 10px;border-radius:4px;background:var(--card);border:1px solid var(--linha);color:var(--escuro);font-size:.85rem}
+.validade.expirada{background:#efe6df;border-color:#e0cfc3;color:#7a4a32}
+@media (max-width:700px){.condicoes{grid-template-columns:1fr}.condicoes div{grid-template-columns:1fr;gap:2px}}
+
+/* CONTATO (fundo escuro) com os destaques */
+.contato{background:var(--escuro);color:var(--fundo);padding:clamp(44px,7vw,80px) 0;margin-top:clamp(20px,4vw,40px)}
+.contato .rot{color:var(--oliva-claro)}
+.contato h2{font-size:clamp(2.2rem,5vw,3.4rem);margin:10px 0 8px}
+.contato h2 em{font-style:normal;color:var(--oliva-claro)}
+.contato .onde{margin:0 0 24px;color:var(--bloco);font-size:.95rem}
+.canais{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;list-style:none;margin:0;padding:0}
+.canais a{display:block;padding:14px 16px;border:1px solid var(--apoio);border-radius:8px;color:var(--fundo);text-decoration:none;font-size:.95rem;overflow-wrap:anywhere}
+.canais a:hover{border-color:var(--oliva-claro)}
+.canais small{display:block;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--oliva-claro)}
+@media (max-width:760px){.canais{grid-template-columns:1fr}}
+.faixa-videos{margin-top:clamp(36px,6vw,56px);padding-top:clamp(28px,5vw,40px);border-top:1px solid var(--apoio)}
+.faixa-videos .rot{display:block;margin-bottom:16px}
+.videos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:760px}
+.video{display:grid;gap:10px;align-content:start}
+.video .tela{position:relative;aspect-ratio:9/16;overflow:hidden;border-radius:10px;background:var(--apoio)}
+.video img,.video iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.video .pilula{position:absolute;top:10px;left:10px;z-index:2;padding:4px 10px;border-radius:999px;background:rgba(236,235,230,.9);color:var(--escuro);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase}
+.video button{position:absolute;inset:0;display:grid;place-items:center;width:100%;border:0;background:linear-gradient(to top,rgba(20,23,25,.4),rgba(20,23,25,0) 50%);cursor:pointer}
+.video .play{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:rgba(236,235,230,.28);border:1px solid rgba(236,235,230,.7);backdrop-filter:blur(4px)}
+.video .play::before{content:"";margin-left:4px;border-left:13px solid #fff;border-top:8px solid transparent;border-bottom:8px solid transparent}
+.video .estrelas{color:var(--oliva-claro);letter-spacing:.2em;font-size:.75rem}
+.video blockquote{margin:0;font-size:.85rem;line-height:1.5;color:var(--fundo)}
+.video .selo-av{font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--oliva-claro)}
+@media (max-width:700px){.videos{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 22px;margin:0 -22px;padding:0 22px;gap:12px;scrollbar-width:none}.videos::-webkit-scrollbar{display:none}.video{flex:0 0 58%;scroll-snap-align:start}}
+footer{text-align:center;font-size:.85rem;color:var(--apoio);padding:28px 0 10px}
+
+/* RESUMO FIXO */
+.resumo{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(246,245,241,.97);backdrop-filter:blur(8px);border-top:1px solid var(--linha);box-shadow:0 -8px 24px rgba(34,39,42,.08)}
+.resumo .wrap{display:flex;align-items:center;gap:14px 20px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.resumo .itens{flex:1 1 280px;font-size:.9rem;color:var(--apoio);line-height:1.4}
+.resumo .itens b{font-weight:500;color:var(--escuro)}
+.resumo .total{font-family:var(--titulo);font-size:1.5rem;white-space:nowrap}
+.resumo .total small{display:block;font-family:var(--texto);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--apoio)}
+.resumo .acoes{display:flex;gap:8px;flex-wrap:wrap}
+.resumo input{height:44px;padding:0 12px;border:1px solid var(--linha);border-radius:6px;background:#fff;font:inherit;font-size:.95rem;min-width:180px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border:1.5px solid var(--escuro);border-radius:4px;background:transparent;color:var(--escuro);font:500 .82rem var(--texto);letter-spacing:.14em;text-transform:uppercase;cursor:pointer;text-decoration:none}
+.btn:hover{background:#fff}
+.btn.cheio{background:var(--escuro);color:var(--fundo)}
+.btn.cheio:hover{background:var(--oliva);border-color:var(--oliva)}
+.aviso-resumo{flex-basis:100%;margin:0;font-size:.85rem;color:#7a4a32}
+.aviso-resumo.ok{color:#4f5a2c}
+@media (max-width:640px){
+  body{padding-bottom:130px}
+  .capa{grid-template-columns:1fr;gap:34px}
+  .foto{max-width:320px;width:calc(100% - 14px);justify-self:center}
+  .resumo .wrap{gap:6px 10px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+  .resumo .itens{flex-basis:100%;font-size:.8rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .resumo .total{font-size:1.15rem;flex:1}
+  .resumo .total small{font-size:.56rem}
+  .resumo .acoes{margin-left:auto;flex-wrap:nowrap;gap:6px}
+  .resumo .btn{min-height:40px;padding:0 12px;font-size:.7rem;letter-spacing:.08em}
+  .resumo .so-pc{display:none}
+  .resumo input{flex:1 1 100%;min-width:0;height:40px}
+}
+.erro{padding:60px 20px;text-align:center}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* PDF (Imprimir > Salvar como PDF) */
+@page{size:A4;margin:14mm 12mm}
+@media print{
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{background:#fff;padding:0;font-size:11pt}
+  .resumo,.no-pdf,.video button,.video iframe{display:none!important}
+  .wrap{max-width:none;padding:0}
+  .topo{padding-top:0}
+  .capa{grid-template-columns:1.2fr .8fr;padding-top:0}
+  .foto{max-width:none}
+  .secao{padding:24px 0;break-inside:auto}
+  .cabeca,.opcao,.pro,.adic,.passo,.condicoes div,.video,.recado,.canais li,.autoridade{break-inside:avoid}
+  .cabeca{break-after:avoid}
+  .pros{grid-template-columns:repeat(3,1fr)}
+  .passos{grid-template-columns:repeat(4,1fr)}
+  .opcao:hover,.adic:hover{border-color:var(--linha)}
+  .opcoes{grid-template-columns:repeat(6,1fr);gap:6px}
+  .opcao{padding:10px 10px 8px}
+  .opcao .q{font-size:1.05rem}
+  .opcao.sel,.adic.sel{box-shadow:inset 0 0 0 2px var(--escuro)}
+  .marca-sel,.adic input{display:none}
+  .grupo{margin-top:18px;break-inside:avoid}
+  .contato{break-before:page;margin-top:0;padding:28px 18px;border-radius:0}
+  .canais{grid-template-columns:repeat(3,1fr)}
+  .videos{display:grid;grid-template-columns:repeat(3,46mm);margin:0;padding:0}
+  .video{flex:none}
+  footer{padding-top:14px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topo"><a class="assina" href="https://rodrigopress.github.io/portfolio/">Rodrigo Press</a><span class="rot">Proposta comercial</span></div>
+</div>
+<main id="app"><p class="erro">Carregando a proposta…</p></main>
+
+<script src="../js/banco.js"></script>
+<script>
+{
+/* Ligação com o banco: só a URL e a chave pública do js/banco.js (sem chave secreta) */
+const URL_BANCO = window.SUPABASE_URL || "", CHAVE = window.SUPABASE_CHAVE || "";
+const WHATS = "5551985222777";
+const EMAIL = "contatopressrodrigo@gmail.com";   /* avisos por e-mail (FormSubmit, o mesmo do formulário do site) */
+const app = document.getElementById("app");
+const busca = new URLSearchParams(location.search);
+const id = (busca.get("id") || "").replace(/[^a-z0-9-]/gi, "").slice(0, 120);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const reais = v => "R$ " + Math.round(Number(v) || 0).toLocaleString("pt-BR");
+const MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
+const dataDe = (iso) => { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(iso || "")); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null; };
+const dataLonga = (d) => d ? `${d.getDate()} de ${MESES[d.getMonth()]} de ${d.getFullYear()}` : "";
+const dataCurta = (d) => d ? d.toLocaleDateString("pt-BR") : "";
+const local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+
+/* e-mail de aviso pro Rodrigo (não guarda nada, só avisa) */
+function avisaPorEmail(assunto, linhas) {
+  if (local) return Promise.resolve();
+  return fetch("https://formsubmit.co/ajax/" + EMAIL, { method: "POST", keepalive: true,
+    headers: { "Content-Type": "application/json", Accept: "application/json" },
+    body: JSON.stringify({ _subject: assunto, _template: "box", Proposta: linhas.join("\n"),
+      Painel: "https://rodrigopress.github.io/portfolio/admin/#propostas" }) }).catch(() => {});
+}
+
+/* É o Rodrigo abrindo? (logado no painel neste navegador, ou link com &previa=1). Aí não conta. */
+function ehORodrigo() {
+  if (busca.get("previa") === "1") return true;
+  try {
+    if (localStorage.getItem("naoContarVisita") === "1") return true;
+    for (let i = 0; i < localStorage.length; i++) { if (/^sb-.+-auth-token$/.test(localStorage.key(i) || "")) return true; }
+  } catch (e) {}
+  return false;
+}
+
+/* Registra que a marca abriu a proposta (aparece no painel, em Propostas).
+   A função do banco devolve "true" só na PRIMEIRA abertura: aí sai o e-mail de aviso. */
+function registraAbertura(marca) {
+  try {
+    if (!URL_BANCO || !id || local || ehORodrigo()) return;
+    const chave = "proposta-aberta-" + id;
+    if (sessionStorage.getItem(chave)) return;   /* recarregar a mesma aba não conta de novo */
+    sessionStorage.setItem(chave, "1");
+    fetch(URL_BANCO + "/rest/v1/rpc/registra_abertura_proposta", { method: "POST", keepalive: true,
+      headers: { apikey: CHAVE, "Content-Type": "application/json" }, body: JSON.stringify({ p_proposta: id }) })
+      .then(r => r.ok ? r.json() : false)
+      .then(primeira => {
+        if (primeira === true) {
+          const quando = new Date().toLocaleString("pt-BR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
+          avisaPorEmail(`A marca ${marca || id} abriu a proposta`, [`${marca || id} abriu a proposta pela primeira vez.`, `Quando: ${quando}`, `Link: ${location.origin}${location.pathname}?id=${id}`]);
+        }
+      }).catch(() => {});
+  } catch (e) {}
+}
+
+function monta(V, P) {
+  const precos = Object.assign({}, P.precos || {});
+  const preco = (o) => (precos[o.id] != null ? Number(precos[o.id]) : o.preco);
+  const destaque = String(P.destaque || "");
+  const marca = String(P.marca || "").trim();
+  const envio = dataDe(P.dataEnvio);
+  const dias = Number(V.validadeDias) || 15;
+  const vence = envio ? new Date(envio.getFullYear(), envio.getMonth(), envio.getDate() + dias) : null;
+  const hoje = new Date(); hoje.setHours(0, 0, 0, 0);
+  const expirou = vence && hoje > vence;
+  if (marca) document.title = "Proposta comercial para " + marca + " · Rodrigo Press";
+  const A = V.autoridade || {};
+
+  /* tudo que dá para escolher */
+  const principais = [
+    ...V.avulso.map(o => ({ id: o.id, grupo: "avulso", nome: `${o.qtd} ${o.qtd === 1 ? "vídeo" : "vídeos"} (avulso)`, curto: `${o.qtd} ${o.qtd === 1 ? "vídeo" : "vídeos"}`, qtd: o.qtd, preco: preco(o), mensal: false })),
+    ...V.mensal.map(o => ({ id: o.id, grupo: "mensal", nome: `Pacote mensal de ${o.qtd} vídeos`, curto: `${o.qtd} vídeos`, qtd: o.qtd, preco: preco(o), mensal: true })),
+    ...V.pro.map(o => ({ id: o.id, grupo: "pro", nome: `Pacote Pro ${o.id}`, curto: o.id, preco: preco(o), itens: o.itens || [], selo: o.selo || "", mensal: false }))
+  ];
+  const adicionais = V.adicionais.map(a => ({ ...a, preco: preco(a) }));
+  const estado = { principal: principais.some(o => o.id === destaque) ? destaque : "", extras: new Set() };
+  const indicado = (oid) => oid === destaque ? '<span class="indicado">Indicado pra vocês</span>' : "";
+
+  const opcao = (o) => `<button type="button" class="opcao" data-op="${esc(o.id)}" aria-pressed="false">${indicado(o.id)}<span class="marca-sel" aria-hidden="true"></span>
+      <span class="q">${esc(o.curto)}</span><span class="v">${reais(o.preco)}${o.mensal ? "<small style=\"font-weight:300\">/mês</small>" : ""}</span>
+      ${o.qtd > 1 ? `<span class="u">${reais(o.preco / o.qtd)} por vídeo</span>` : `<span class="u">&nbsp;</span>`}</button>`;
+  const pro = (o) => `<button type="button" class="opcao pro${o.selo ? " escuro" : ""}" data-op="${esc(o.id)}" aria-pressed="false">${indicado(o.id)}<span class="marca-sel" aria-hidden="true"></span>
+      ${o.selo ? `<span class="selo">${esc(o.selo)}</span>` : ""}<span class="nome">${esc(o.curto)}</span><span class="preco">${reais(o.preco)}</span>
+      <ul>${o.itens.map(i => `<li>${esc(i)}</li>`).join("")}</ul></button>`;
+
+  app.innerHTML = `
+  <div class="wrap">
+    <section class="capa">
+      <div>
+        <p class="rot">Rodrigo Press · UGC Creator</p>
+        <p class="para">Proposta comercial${marca ? ` <b>para ${esc(marca)}</b>` : ""}</p>
+        ${envio ? `<p class="enviada">Enviada em ${dataLonga(envio)}</p>` : ""}
+        <h1>Direto ao ponto <em>que vende.</em></h1>
+        <p class="apoio">Vídeos objetivos, com visão masculina e estratégia de venda, que transformam o diferencial da sua marca em motivo de compra.</p>
+        <div class="autoridade">
+          <div class="nota"><strong>${esc(A.nota || "5,0")}</strong><span class="estrelas" aria-hidden="true">★★★★★</span><span>${esc(A.rotulo || "nas avaliações")}</span></div>
+          ${(A.marcas || []).length ? `<p class="marcas">${A.marcas.map(esc).join('<i aria-hidden="true">·</i>')}</p>` : ""}
+        </div>
+      </div>
+      <figure class="foto"><div class="moldura"><img src="../capa.jpg?v=2" alt="Rodrigo Press sorrindo, de camiseta marrom, em um terraço com plantas" width="1000" height="1250"></div></figure>
+    </section>
+    ${P.observacao ? `<blockquote class="recado">${esc(P.observacao)}<small>Um recado do Rodrigo</small></blockquote>` : ""}
+
+    <section class="secao" id="investimento">
+      <div class="cabeca"><span class="rot">Investimento</span><h2>Vídeos <em>UGC</em></h2>
+        <p>Cada vídeo inclui roteiro, gravação, edição e foto de capa. Uso de imagem vitalício no orgânico e por 3 meses em anúncios.</p></div>
+      <p class="no-pdf" style="font-size:.9rem;color:var(--apoio)">Toque no formato que você quer. O resumo aparece embaixo da tela.</p>
+      <div class="grupo"><h3>Contratação avulsa</h3><p class="dica">Para uma campanha pontual.</p>
+        <div class="opcoes">${principais.filter(o => o.grupo === "avulso").map(opcao).join("")}</div></div>
+      <div class="grupo"><h3>Pacote mensal</h3><p class="dica">Recorrência mínima de 3 meses, com calendário de conteúdo e prioridade na agenda.</p>
+        <div class="opcoes">${principais.filter(o => o.grupo === "mensal").map(opcao).join("")}</div></div>
+      <ul class="inclui" aria-label="Em todos os vídeos">${["Roteiro", "Gravação", "Edição", "Foto de capa", "1 rodada de ajuste", "Uso orgânico vitalício", "Ads por 3 meses", "Entrega em alta via Google Drive"].map(t => `<li>${t}</li>`).join("")}</ul>
+    </section>
+
+    <section class="secao" id="pro">
+      <div class="cabeca"><span class="rot">Para anúncios</span><h2>Pacotes <em>Pro</em></h2>
+        <p>Pensados para tráfego pago: mais tempo de uso em anúncios e versões para testar o que vende mais.</p></div>
+      <div class="pros">${principais.filter(o => o.grupo === "pro").map(pro).join("")}</div>
+    </section>
+
+    <section class="secao" id="adicionais">
+      <div class="cabeca"><span class="rot">Para completar</span><h2><em>Adicionais</em></h2></div>
+      <div class="adicionais">${adicionais.map(a => `<label class="adic" data-ad="${esc(a.id)}"><input type="checkbox" value="${esc(a.id)}"><span>${esc(a.nome)}</span><b>${reais(a.preco)}</b></label>`).join("")}</div>
+    </section>
+
+    <section class="secao" id="processo">
+      <div class="cabeca"><span class="rot">Processo</span><h2>Como funciona <em>a parceria</em></h2></div>
+      <ol class="passos">
+        <li class="passo"><span class="n">01</span><span class="etapa">Briefing</span><h3>Entender a sua marca</h3><p>Objetivo da campanha, público, tom e referências. Tudo alinhado e com contrato assinado.</p></li>
+        <li class="passo"><span class="n">02</span><span class="etapa">Roteiro</span><h3>Traduzir o diferencial</h3><p>Escrevo o roteiro e envio para sua aprovação, ou gravo a partir do roteiro da sua marca.</p></li>
+        <li class="passo"><span class="n">03</span><span class="etapa">Gravação</span><h3>Produzir com estratégia</h3><p>Com o produto em mãos, gravo e edito com gancho forte, ritmo e foco no que faz o cliente decidir.</p></li>
+        <li class="passo"><span class="n">04</span><span class="etapa">Entrega</span><h3>Pronto para converter</h3><p>Vídeos em alta resolução pelo Google Drive, com foto de capa, no prazo combinado.</p></li>
+      </ol>
+    </section>
+
+    <section class="secao" id="condicoes">
+      <div class="cabeca"><span class="rot">Condições</span><h2>Tudo <em>combinado</em></h2></div>
+      <dl class="condicoes">
+        <div><dt>Prazo</dt><dd>Definido em contrato, contado a partir do recebimento do produto.</dd></div>
+        <div><dt>Ajustes</dt><dd>1 rodada de ajuste inclusa em cada vídeo.</dd></div>
+        <div><dt>Pagamento</dt><dd>50% na aprovação e 50% na entrega, via Pix ou transferência, com nota fiscal.</dd></div>
+        <div><dt>Produto</dt><dd>Enviado pela marca, com frete por conta da marca.</dd></div>
+        <div><dt>Uso de imagem</dt><dd>Orgânico vitalício. Ads por 3 meses (6 meses nos Pacotes Pro), renovável.</dd></div>
+        <div><dt>Validade</dt><dd>Valores válidos por ${dias} dias a partir do envio desta proposta.
+          ${vence ? (expirou ? `<br><span class="validade expirada">Proposta expirada, me chama que eu atualizo.</span>` : `<br><span class="validade">Válida até ${dataCurta(vence)}</span>`) : ""}</dd></div>
+      </dl>
+    </section>
+  </div>
+
+  <section class="contato" id="contato">
+    <div class="wrap">
+      <span class="rot">Contato</span>
+      <h2>Vamos criar <em>juntos?</em></h2>
+      <p class="onde">Porto Alegre · RS</p>
+      <ul class="canais">
+        <li><a href="https://wa.me/${WHATS}" target="_blank" rel="noopener"><small>WhatsApp</small>(51) 98522-2777</a></li>
+        <li><a href="mailto:${EMAIL}"><small>E-mail</small>${EMAIL}</a></li>
+        <li><a href="https://www.instagram.com/pressrodrigo/" target="_blank" rel="noopener"><small>Instagram</small>@pressrodrigo</a></li>
+      </ul>
+      ${(V.destaques || []).length ? `<div class="faixa-videos"><span class="rot">O que as marcas disseram</span>
+        <div class="videos">${V.destaques.map(d => `<div class="video"><div class="tela"><img src="${esc(d.capa)}" alt="Vídeo para ${esc(d.marca)}" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${esc(d.youtube)}/oardefault.jpg'">
+          <span class="pilula">${esc(d.marca)} · ${esc(d.nicho)}</span>
+          <button type="button" data-yt="${esc(d.youtube)}" aria-label="Assistir ao vídeo para ${esc(d.marca)}"><span class="play" aria-hidden="true"></span></button></div>
+          <span class="estrelas" aria-label="5 estrelas">★★★★★</span><blockquote>“${esc(d.avaliacao)}”</blockquote><span class="selo-av">Avaliação verificada · Seu Influencer</span></div>`).join("")}</div></div>` : ""}
+    </div>
+  </section>
+  <footer class="wrap">Rodrigo Press · UGC Creator · Porto Alegre, RS</footer>
+
+  <div class="resumo" role="region" aria-label="Resumo da escolha">
+    <div class="wrap">
+      <p class="itens" id="r-itens"></p>
+      <div class="total" id="r-total"></div>
+      ${marca ? "" : `<input id="r-marca" type="text" placeholder="Nome da sua marca" aria-label="Nome da sua marca" autocomplete="organization">`}
+      <div class="acoes"><button class="btn" type="button" id="r-pdf">Baixar<span class="so-pc">&nbsp;em</span>&nbsp;PDF</button><button class="btn cheio" type="button" id="r-fechar">Quero fechar</button></div>
+      <p class="aviso-resumo" id="r-aviso" role="status" hidden></p>
+    </div>
+  </div>`;
+
+  /* escolha */
+  const escolhidos = () => {
+    const p = principais.find(o => o.id === estado.principal);
+    const ex = adicionais.filter(a => estado.extras.has(a.id));
+    const total = (p ? p.preco : 0) + ex.reduce((s, a) => s + a.preco, 0);
+    return { p, ex, total };
+  };
+  const atualiza = () => {
+    app.querySelectorAll("[data-op]").forEach(b => { const on = b.dataset.op === estado.principal; b.classList.toggle("sel", on); b.setAttribute("aria-pressed", on); });
+    app.querySelectorAll("[data-ad]").forEach(l => { const on = estado.extras.has(l.dataset.ad); l.classList.toggle("sel", on); l.querySelector("input").checked = on; });
+    const { p, ex, total } = escolhidos();
+    const itens = document.getElementById("r-itens"), tot = document.getElementById("r-total");
+    if (!p && !ex.length) { itens.innerHTML = "Escolha um formato acima para ver o total estimado."; tot.innerHTML = ""; return; }
+    itens.innerHTML = [p ? `<b>${esc(p.nome)}</b> ${reais(p.preco)}${p.mensal ? "/mês" : ""}` : "", ...ex.map(a => `${esc(a.nome)} ${reais(a.preco)}`)].filter(Boolean).join(" · ");
+    tot.innerHTML = `<small>Total estimado</small>${reais(total)}${p && p.mensal ? "<span style=\"font-size:.9rem\">/mês</span>" : ""}`;
+  };
+  app.querySelectorAll("[data-op]").forEach(b => b.addEventListener("click", () => { estado.principal = estado.principal === b.dataset.op ? "" : b.dataset.op; atualiza(); }));
+  app.querySelectorAll("[data-ad] input").forEach(i => i.addEventListener("change", () => { i.checked ? estado.extras.add(i.value) : estado.extras.delete(i.value); atualiza(); }));
+  atualiza();
+
+  /* vídeos: tocam aqui mesmo */
+  app.querySelectorAll("[data-yt]").forEach(b => b.addEventListener("click", () => {
+    const f = document.createElement("iframe");
+    f.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(b.dataset.yt) + "?autoplay=1&playsinline=1&rel=0";
+    f.allow = "autoplay; encrypted-media; picture-in-picture"; f.allowFullscreen = true; f.title = b.getAttribute("aria-label");
+    b.parentElement.appendChild(f); b.remove();
+  }));
+
+  document.getElementById("r-pdf").addEventListener("click", () => window.print());
+
+  const aviso = document.getElementById("r-aviso");
+  const mostra = (t, ok) => { aviso.textContent = t; aviso.className = "aviso-resumo" + (ok ? " ok" : ""); aviso.hidden = false; };
+  document.getElementById("r-fechar").addEventListener("click", async () => {
+    const { p, ex, total } = escolhidos();
+    if (!p && !ex.length) { mostra("Escolha um formato antes de fechar."); document.getElementById("investimento").scrollIntoView(); return; }
+    const campoMarca = document.getElementById("r-marca");
+    const nomeMarca = marca || (campoMarca ? campoMarca.value.trim() : "");
+    if (!nomeMarca) { mostra("Escreva o nome da sua marca."); campoMarca && campoMarca.focus(); return; }
+    const lista = [p ? `${p.nome} (${reais(p.preco)}${p.mensal ? "/mês" : ""})` : "", ...ex.map(a => `${a.nome} (${reais(a.preco)})`)].filter(Boolean);
+    const texto = `Olá, Rodrigo! Sou da ${nomeMarca} e quero fechar: ${lista.join(" + ")} (total estimado ${reais(total)}${p && p.mensal ? " por mês" : ""}).`;
+    /* abre o WhatsApp já, para o navegador não bloquear */
+    window.open("https://wa.me/" + WHATS + "?text=" + encodeURIComponent(texto), "_blank", "noopener");
+    mostra("Abri o WhatsApp com a mensagem pronta. É só tocar em enviar por lá.", true);
+    if (!URL_BANCO || ehORodrigo()) return;   /* o Rodrigo testando não grava nem manda e-mail */
+    const corpo = { proposta: id || "geral", marca: nomeMarca.slice(0, 120), total, mensal: !!(p && p.mensal),
+      itens: [...(p ? [{ id: p.id, nome: p.nome, preco: p.preco, mensal: p.mensal }] : []), ...ex.map(a => ({ id: a.id, nome: a.nome, preco: a.preco }))] };
+    try {
+      await fetch(URL_BANCO + "/rest/v1/proposta_respostas", { method: "POST", keepalive: true,
+        headers: { apikey: CHAVE, "Content-Type": "application/json", Prefer: "return=minimal" }, body: JSON.stringify(corpo) });
+    } catch (e) {}
+    avisaPorEmail(`${nomeMarca} quer fechar: ${reais(total)}${p && p.mensal ? "/mês" : ""}`,
+      [`Marca: ${nomeMarca}`, `Escolha: ${lista.join(" + ")}`, `Total estimado: ${reais(total)}${p && p.mensal ? " por mês" : ""}`, `Proposta: ${id || "versão geral"}`]);
+  });
+}
+
+Promise.all([
+  fetch("valores.json", { cache: "no-store" }).then(r => { if (!r.ok) throw 0; return r.json(); }),
+  id ? fetch("p/" + id + ".json", { cache: "no-store" }).then(r => { if (!r.ok) throw 1; return r.json(); }) : Promise.resolve({})
+]).then(([V, P]) => { monta(V, P); if (id) registraAbertura(String(P.marca || "")); })
+  .catch((e) => { app.innerHTML = `<p class="erro">${e === 1 ? "Não encontrei esta proposta. Confira o link que você recebeu." : "Não consegui carregar a proposta agora. Tente de novo em instantes."}</p>`; });
+}
+</script>
+</body>
+</html>
